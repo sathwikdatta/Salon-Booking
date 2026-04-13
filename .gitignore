@@ -1,0 +1,16 @@
+.idea/
+*.iml
+
+**/target/
+
+.classpath
+.project
+.settings/
+
+.mvn/wrapper/maven-wrapper.jar
+
+*.log
+logs/
+
+.DS_Store
+Thumbs.db
